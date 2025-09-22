@@ -32,9 +32,9 @@ python github-activity-cli.py kamranahmedse
 ```
 ### Output:
 Recent activity for kamranahmedse:
- ⭐ Starred repository: humblepenguinn/thmbly
-⭐ Starred repository: humblepenguinn/mv
- 📦  Pushed 1 commit(s) to kamranahmedse/developer-roadmap
+- ⭐ Starred repository: humblepenguinn/thmbly
+- ⭐ Starred repository: humblepenguinn/mv
+- 📦  Pushed 1 commit(s) to kamranahmedse/developer-roadmap
 
 ## Error Handling
 - Invalid username: Shows an error message (e.g., "User not found).
