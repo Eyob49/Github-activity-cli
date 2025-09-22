@@ -32,7 +32,7 @@ python github-activity-cli.py kamranahmedse
 ```
 ### Output:
 Recent activity for kamranahmedse:
-- ⭐ Starred repository: humblepenguinn/thmbly
+- 🐛 Closed issue in kamranahmedse/developer-roadmap
 - ⭐ Starred repository: humblepenguinn/mv
 - 📦  Pushed 1 commit(s) to kamranahmedse/developer-roadmap
 
