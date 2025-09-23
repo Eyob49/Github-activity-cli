@@ -15,11 +15,11 @@ A simple command-line tool to fetch and display a GitHub user's recent public ac
 ## Installation
 1. Clone this repository:
    ```bash
-   git clone https://github.com/Eyob49/github_activity-cli.git
+   git clone https://github.com/Eyob49/Github_activity-cli.git
    ```
 2. Navigate to the project folder:
    ```bash
-   cd github-activity-cli
+   cd Github-activity-cli
    ```
 ## Usage
 Run the script with a GitHub username as an argument
