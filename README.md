@@ -1,6 +1,7 @@
 # GitHub User Activity CLI
 
 A simple command-line tool to fetch and display a GitHub user's recent public activity using the GitHub API.
+(`https://roadmap.sh/projects/github-user-activity`)
 
 ## Features 
 - Fetches recent activity for a specified GitHub username.
